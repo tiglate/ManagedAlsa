@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ManagedAlsa/ManagedAlsa.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ManagedAlsa.Tests/ManagedAlsa.Tests.csproj" />
+  </Folder>
+</Solution>
